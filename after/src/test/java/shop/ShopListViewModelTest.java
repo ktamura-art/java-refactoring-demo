@@ -90,6 +90,33 @@ class ShopListViewModelTest {
     }
 
     @Test
+    @DisplayName("並び替え：NEWEST はカテゴリ内で新着（createdAt降順）")
+    void sort_byNewest_withinCategory() {
+        ShopListViewModel vm = newViewModel();
+        vm.load();
+
+        ScreenUiState state = vm.onSortChanged(SortType.NEWEST);
+        List<ListItem> items = state.items();
+
+        // スポーツ内: RunFast(20240115) → Sporty(20240101) の新着降順
+        assertEquals("スポーツ", ((ListItem.Section) items.get(0)).title());
+        assertEquals("RunFast", ((ListItem.Item) items.get(1)).name());
+        assertEquals("Sporty", ((ListItem.Item) items.get(2)).name());
+    }
+
+    @Test
+    @DisplayName("境界：onSearch(null) は空検索と同じ扱い（全件Content）")
+    void search_null_isTreatedAsEmpty() {
+        ShopListViewModel vm = newViewModel();
+        vm.load();
+
+        ScreenUiState state = vm.onSearch(null);
+        ScreenUiState.Content content =
+                assertInstanceOf(ScreenUiState.Content.class, state);
+        assertEquals(6, content.items().size());
+    }
+
+    @Test
     @DisplayName("空：一致なしなら Empty で items は空")
     void search_noMatch_returnsEmpty() {
         ShopListViewModel vm = newViewModel();

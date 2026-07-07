@@ -191,8 +191,9 @@
         <div class="tcard">
           <div class="ico">✓</div>
           <h3>検証済み</h3>
-          <p>正常系・検索・並び替え・境界・空をカバーするテストが、人の目視ではなく機械的に合否を判定します。</p>
+          <p>テストが機械的に合否を判定するだけでなく、<strong>PITのミューテーションテスト</strong>で「注入したバグを実際に殺せる」ことまで実JVMで検証済み。</p>
           <span class="proof" id="proof-tests">JUnit相当：6/6 passed</span>
+          <span class="proof" style="margin-top:8px">変異kill率：22/22（100%）</span>
         </div>
         <div class="tcard">
           <div class="ico">⟳</div>
@@ -254,7 +255,8 @@
         </div>
       </div>
       <p class="note">↑はブラウザ上の再現です。<strong>実JVMでの本物の保証</strong>は、旧↔新を同一クラスパスで突き合わせる<strong>特性化テスト（約300入力）</strong>＋<strong>GitHub ActionsのCI</strong>が担います →
-        <a href="https://github.com/ktamura-art/java-refactoring-demo/blob/main/verification/src/test/java/shop/BehaviorEquivalenceTest.java" style="color:var(--accent)">BehaviorEquivalenceTest.java ↗</a> ／
+        <a href="https://github.com/ktamura-art/java-refactoring-demo/blob/main/verification/src/test/java/shop/BehaviorEquivalenceTest.java" style="color:var(--accent)">特性化テスト ↗</a> ／
+        <a href="https://github.com/ktamura-art/java-refactoring-demo/blob/main/docs/05-mutation-testing.md" style="color:var(--accent)">PIT変異解析 ↗</a> ／
         <a href="https://github.com/ktamura-art/java-refactoring-demo/actions" style="color:var(--accent)">CI 実行結果 ↗</a></p>
     </div>
   </section>

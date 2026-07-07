@@ -82,9 +82,8 @@ public class ShopListViewModel {
     }
 
     private boolean matchesSearch(Shop s) {
-        if (searchText.isEmpty()) {
-            return true;
-        }
+        // 空文字なら contains("") が常に true になるため、早期returnは不要。
+        // （PITのミューテーションテストで「等価な冗長分岐」として検出され削除）
         return s.name().toLowerCase(Locale.ROOT)
                 .contains(searchText.toLowerCase(Locale.ROOT));
     }

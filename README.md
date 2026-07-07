@@ -16,14 +16,19 @@
    旧実装 `ShopListScreen` と 新実装 `ShopListViewModel` を**同一クラスパス上で実際に動かし**、
    ショップ名の全部分文字列（＋空・非ヒット・大小変化）を機械生成した**約300入力すべて**で、
    描画される行文字列が**バイト単位で一致**することを断言。JS 移植ではなく本物の before/after を比較。
-2. **CIで実 `javac` + JUnit** — push のたびに GitHub Actions が Temurin 21 でコンパイル＆全テスト実行（バッジ参照）。
-3. **コンパイル時の網羅性検査** — `ListItem` が `sealed` なので、`switch` の分岐漏れは
+2. **ミューテーションテスト（PIT）** — テストが「実際にバグを殺せるか」を検証。
+   ロジック層で **test strength 100%（22/22変異をkill・STRONGERセット）**、閾値100%未満はCI失敗。
+   PITが実際にテスト漏れ1件と冗長コード1件を炙り出し、両方を修正した経緯は
+   → [`docs/05-mutation-testing.md`](docs/05-mutation-testing.md)。
+3. **CIで実 `javac` + JUnit + PIT** — push のたびに GitHub Actions が Temurin 21 でコンパイル＆全テスト＆変異解析（バッジ参照）。
+4. **コンパイル時の網羅性検査** — `ListItem` が `sealed` なので、`switch` の分岐漏れは
    実行時ではなく**コンパイルエラー**になる（→ [`docs/04-compile-safety.md`](docs/04-compile-safety.md) に javac ログ）。
 
 ```
-$ ./gradlew test
+$ ./gradlew test pitest
 BUILD SUCCESSFUL
-313 tests, 0 failures   # 特性化 307 入力 + ユニット 6
+315 tests, 0 failures        # 特性化 307 入力 + ユニット 8
+mutation: 22/22 killed (100%), test strength 100%
 ```
 
 ## 🔗 ブラウザデモ（非エンジニア向けの補助）
@@ -53,6 +58,7 @@ docs/                     Doc-First の設計書
   02-design.md            型設計・状態一元化・責務分割
   03-tasks.md             タスク分解
   04-compile-safety.md    型による網羅性検査の実証（javacログ）
+  05-mutation-testing.md  PITでテストの実効性を証明（100%）
 before/…/ShopListScreen.java            レガシー実装
 after/…/                                 リファクタ後
   model/  ListItem / ScreenUiState / SortType
@@ -70,9 +76,10 @@ Java 21 以上（`switch` パターンマッチ・`record`・`sealed`）。
 
 ```bash
 ./gradlew test          # コンパイル + JUnit + 特性化テスト
+./gradlew pitest        # ミューテーションテスト（PIT・閾値100%）
 ```
 
-`build/reports/tests/test/index.html` に HTML レポートが出力される。
+レポート：`build/reports/tests/test/index.html`（テスト）、`build/reports/pitest/index.html`（変異解析）。
 
 ## ライセンス
 

@@ -22,9 +22,14 @@ jobs:
       - name: Run tests
         run: ./gradlew test --no-daemon --console=plain
 
-      - name: Upload test report
+      - name: Mutation testing (PIT, threshold 100%)
+        run: ./gradlew pitest --no-daemon --console=plain
+
+      - name: Upload reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: test-report
-          path: build/reports/tests/test
+          name: reports
+          path: |
+            build/reports/tests/test
+            build/reports/pitest
