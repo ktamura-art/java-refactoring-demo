@@ -4,6 +4,9 @@ target/
 build/
 *.class
 
+# Gradle
+.gradle/
+
 # IDE
 .idea/
 .vscode/

@@ -253,7 +253,9 @@
           <div class="summary" id="test-summary"></div>
         </div>
       </div>
-      <p class="note">実機のJVM上でも同じ結果になるよう <code>after/…/ShopListViewModelTest.java</code>（JUnit 5）を同梱。CIで <code>javac</code>＋JUnit実行を回せば「常に緑」を継続保証できます。</p>
+      <p class="note">↑はブラウザ上の再現です。<strong>実JVMでの本物の保証</strong>は、旧↔新を同一クラスパスで突き合わせる<strong>特性化テスト（約300入力）</strong>＋<strong>GitHub ActionsのCI</strong>が担います →
+        <a href="https://github.com/ktamura-art/java-refactoring-demo/blob/main/verification/src/test/java/shop/BehaviorEquivalenceTest.java" style="color:var(--accent)">BehaviorEquivalenceTest.java ↗</a> ／
+        <a href="https://github.com/ktamura-art/java-refactoring-demo/actions" style="color:var(--accent)">CI 実行結果 ↗</a></p>
     </div>
   </section>
 

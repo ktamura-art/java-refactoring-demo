@@ -1,24 +1,41 @@
 # Doc-First リファクタリング デモ（純Java + JUnit）
 
+[![CI](https://github.com/ktamura-art/java-refactoring-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/ktamura-art/java-refactoring-demo/actions/workflows/ci.yml)
+
 レガシーな Java 画面クラスを **Doc-First**（設計書を先に完成させてから実装）で
-型安全に作り直した before / after のサンプルと、ブラウザで動く比較デモ。
+型安全に作り直した before / after のサンプル。**「壊れないこと」を実JVM上のテストで証明**する。
 
 > 題材の着想元：ZOZO Tech Blog「Doc-First Fragment Refactoring」。
-> 元記事の Android(Kotlin / Jetpack Compose) を、**純Java（sealed interface + record + switch）** に翻案しています。
+> 元記事の Android(Kotlin / Jetpack Compose) を、**純Java（sealed interface + record + switch）** に翻案。
 
-## 🔗 デモ
+## 実現可能性の証拠（エンジニア向け）
+
+「良くなった」ではなく「**安全に作り直せた**」を、検証可能な形で示す。
+
+1. **特性化テスト（characterization test）** — `verification/…/BehaviorEquivalenceTest.java`
+   旧実装 `ShopListScreen` と 新実装 `ShopListViewModel` を**同一クラスパス上で実際に動かし**、
+   ショップ名の全部分文字列（＋空・非ヒット・大小変化）を機械生成した**約300入力すべて**で、
+   描画される行文字列が**バイト単位で一致**することを断言。JS 移植ではなく本物の before/after を比較。
+2. **CIで実 `javac` + JUnit** — push のたびに GitHub Actions が Temurin 21 でコンパイル＆全テスト実行（バッジ参照）。
+3. **コンパイル時の網羅性検査** — `ListItem` が `sealed` なので、`switch` の分岐漏れは
+   実行時ではなく**コンパイルエラー**になる（→ [`docs/04-compile-safety.md`](docs/04-compile-safety.md) に javac ログ）。
+
+```
+$ ./gradlew test
+BUILD SUCCESSFUL
+313 tests, 0 failures   # 特性化 307 入力 + ユニット 6
+```
+
+## 🔗 ブラウザデモ（非エンジニア向けの補助）
 
 GitHub Pages：**https://ktamura-art.github.io/java-refactoring-demo/**
 
-- 課題カード C1〜C5 をクリックすると、該当コード行がハイライト
-- タブ（画面クラス / 型定義 / 描画 / JUnit）× Before/After トグルで比較
-- 検索・並び替えを操作でき、「挙動は before/after で不変」を実演
+課題カードのハイライト、before/after 出力の一致判定、工程の可視化。
+※ ページ内の実行はブラウザ上の再現であり、**実JVMの保証は上記 CI / 特性化テスト**が担う。
 
-## 題材
+## 題材と課題
 
 「公式ショップ一覧」画面。カテゴリ見出しとショップ項目を並べ、検索・並び替えを行う。
-
-## リファクタリングで解消した課題
 
 | # | 課題 | 種別 | After の解 |
 |---|------|------|-----------|
@@ -35,29 +52,27 @@ docs/                     Doc-First の設計書
   01-spec.md              仕様調査・課題特定
   02-design.md            型設計・状態一元化・責務分割
   03-tasks.md             タスク分解
-before/…/ShopListScreen.java     レガシー実装
-after/…/                          リファクタ後
+  04-compile-safety.md    型による網羅性検査の実証（javacログ）
+before/…/ShopListScreen.java            レガシー実装
+after/…/                                 リファクタ後
   model/  ListItem / ScreenUiState / SortType
   data/   Shop / ShopDao / ShopRepository
   ui/     RowRenderer
   ShopListViewModel.java
-  test/   ShopListViewModelTest.java   (JUnit 5)
-demo/index.html           ブラウザ比較デモ（外部依存なし）
+  test/   ShopListViewModelTest.java      (JUnit 5・ユニット)
+verification/…/BehaviorEquivalenceTest.java  旧↔新の特性化テスト
+demo/index.html           ブラウザ比較デモ
 ```
 
-## テストの実行（Java 17+ / JUnit 5）
+## ビルド & テスト
 
-`after/` を任意のビルドツール（Maven / Gradle）配下に置き、JUnit 5 で実行してください。
-例（junit-platform-console-standalone を使う場合）:
+Java 21 以上（`switch` パターンマッチ・`record`・`sealed`）。
 
 ```bash
-cd after
-javac -d out $(find src/main/java -name "*.java")
-javac -d out -cp out:junit-platform-console-standalone.jar \
-  $(find src/test/java -name "*.java")
-java -jar junit-platform-console-standalone.jar \
-  --class-path out --scan-class-path
+./gradlew test          # コンパイル + JUnit + 特性化テスト
 ```
+
+`build/reports/tests/test/index.html` に HTML レポートが出力される。
 
 ## ライセンス
 
