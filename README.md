@@ -38,6 +38,9 @@ GitHub Pages：**https://ktamura-art.github.io/java-refactoring-demo/**
 課題カードのハイライト、before/after 出力の一致判定、工程の可視化。
 ※ ページ内の実行はブラウザ上の再現であり、**実JVMの保証は上記 CI / 特性化テスト**が担う。
 
+- 🧬 **PITミューテーションレポート（HTML）**：https://ktamura-art.github.io/java-refactoring-demo/demo/pitest/index.html
+  （変異が殺された行の色分けを直接確認できる。`./gradlew pitest` の出力スナップショット）
+
 ## 題材と課題
 
 「公式ショップ一覧」画面。カテゴリ見出しとショップ項目を並べ、検索・並び替えを行う。

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <link rel="stylesheet" type="text/css" href="../style.css">
+</head>
+<body>
+
+
+<h1>RowRenderer.java</h1>
+
+<table class="src">
+
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_1'/>
+1
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_1'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>package shop.ui;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_2'/>
+2
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_2'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_3'/>
+3
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_3'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>import shop.model.ListItem;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_4'/>
+4
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_4'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_5'/>
+5
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_5'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>/**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_6'/>
+6
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_6'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * AFTER &#8212; &#25551;&#30011;&#65288;C1 &#35299;&#28040;&#65289;&#12290;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_7'/>
+7
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_7'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * switch &#12398;&#12497;&#12479;&#12540;&#12531;&#12510;&#12483;&#12481;&#12391;&#22411;&#12372;&#12392;&#12395;&#20998;&#23696;&#12290;sealed &#12398;&#12362;&#12363;&#12370;&#12391; default &#19981;&#35201;&#12289;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_8'/>
+8
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_8'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * &#12363;&#12388; ListItem &#12395;&#31278;&#21029;&#12434;&#36275;&#12377;&#12392;&#12300;&#32178;&#32645;&#12375;&#12390;&#12356;&#12394;&#12356;&#12301;&#12392;&#12467;&#12531;&#12497;&#12452;&#12523;&#12456;&#12521;&#12540;&#12395;&#12394;&#12427;&#12290;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_9'/>
+9
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_9'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * &#65288;BEFORE &#12398; instanceof + &#12461;&#12515;&#12473;&#12488; + &#34;&#26469;&#12394;&#12356;&#12399;&#12378;&#12398; else&#34; &#12364;&#28040;&#12360;&#12427;&#65289;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_10'/>
+10
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_10'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_11'/>
+11
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_11'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>public final class RowRenderer {</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_12'/>
+12
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_12'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='uncovered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_13'/>
+13
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_13'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='uncovered'><pre><span  class=''>    private RowRenderer() {}</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_14'/>
+14
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_14'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_15'/>
+15
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_15'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public static String render(ListItem item) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_16'/>
+16
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_16'>2</a>
+<span>
+1. render : Changed switch default to be first case &rarr; KILLED<br/>
+2. render : replaced return value with &#34;&#34; for shop/ui/RowRenderer::render &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return switch (item) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_17'/>
+17
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_17'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            case ListItem.Section section -&#62; &#34;== &#34; + section.title() + &#34; ==&#34;;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_18'/>
+18
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_18'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            case ListItem.Item shop -&#62; shop.name() + &#34; (&#34; + shop.itemCount() + &#34;)&#34;;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_19'/>
+19
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_19'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        };</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_20'/>
+20
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_20'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_21'/>
+21
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_21'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>}</span></pre></td></tr>
+
+
+
+<tr><td></td><td></td><td><h2>Mutations</h2></td></tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@7b4c50bc_16'>16</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@7b4c50bc_16'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>render<br/><b>Killed by : </b>shop.ShopListViewModelTest.[engine:junit-jupiter]/[class:shop.ShopListViewModelTest]/[method:renderer_formatsBySealedType()]</span></span> Changed switch default to be first case &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>render<br/><b>Killed by : </b>shop.ShopListViewModelTest.[engine:junit-jupiter]/[class:shop.ShopListViewModelTest]/[method:renderer_formatsBySealedType()]</span></span> replaced return value with &#34;&#34; for shop/ui/RowRenderer::render &rarr; KILLED</p> 
+</td>
+</tr>
+
+</table>
+
+
+<h2>Active mutators</h2>
+<ul>
+<li class='mutator'>CONDITIONALS_BOUNDARY</li>
+<li class='mutator'>EMPTY_RETURNS</li>
+<li class='mutator'>EXPERIMENTAL_SWITCH</li>
+<li class='mutator'>FALSE_RETURNS</li>
+<li class='mutator'>INCREMENTS</li>
+<li class='mutator'>INVERT_NEGS</li>
+<li class='mutator'>MATH</li>
+<li class='mutator'>NULL_RETURNS</li>
+<li class='mutator'>PRIMITIVE_RETURNS</li>
+<li class='mutator'>REMOVE_CONDITIONALS_EQUAL_ELSE</li>
+<li class='mutator'>REMOVE_CONDITIONALS_EQUAL_IF</li>
+<li class='mutator'>REMOVE_CONDITIONALS_ORDER_ELSE</li>
+<li class='mutator'>REMOVE_CONDITIONALS_ORDER_IF</li>
+<li class='mutator'>TRUE_RETURNS</li>
+<li class='mutator'>VOID_METHOD_CALLS</li>
+
+</ul>
+
+<h2>Tests examined</h2>
+<ul>
+<li>shop.ShopListViewModelTest.[engine:junit-jupiter]/[class:shop.ShopListViewModelTest]/[method:renderer_formatsBySealedType()] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#171] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#194] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#216] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#239] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#65] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#88] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#277] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#110] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#133] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#107] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#280] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#39] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#145] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#168] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#242] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#265] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#16] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#91] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#31] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#160] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#183] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#204] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#227] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#53] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#76] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#99] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#122] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#288] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#119] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#291] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#302] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#28] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#134] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#230] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#253] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#276] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#157] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#20] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#43] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#64] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#87] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#195] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#215] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#172] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#238] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#299] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#111] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#108] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#17] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#123] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#287] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#90] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#146] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#264] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#169] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#241] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#32] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#52] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#75] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#98] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#184] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#226] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#161] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#249] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#203] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#100] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#301] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#112] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#135] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#298] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#29] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#275] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#158] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#252] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#44] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#21] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#290] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#63] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#40] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#150] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#173] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#237] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#67] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#196] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#214] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#5] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#101] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#124] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#286] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#37] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#147] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#240] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#263] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#14] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#70] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#93] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#109] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#162] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#248] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#55] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#78] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#185] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#202] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#225] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#300] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#136] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#297] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#113] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#26] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#49] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#251] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#274] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#81] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#159] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#41] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#259] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#66] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#89] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#151] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#174] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#236] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#197] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#213] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#6] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#125] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#285] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#102] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#15] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#38] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#92] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#148] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#262] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#30] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#54] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#140] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#77] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#163] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#201] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#247] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#186] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#224] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#209] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#137] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#114] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#296] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#27] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#307] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#273] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#80] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#250] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#42] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#152] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#175] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#198] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#212] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#235] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#258] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#69] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#190] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#7] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#103] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#126] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#284] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#35] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#149] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#261] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#12] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#72] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#95] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#141] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#164] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#187] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#200] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#223] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#246] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#269] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#57] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#208] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#138] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#115] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#295] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#306] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#24] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#47] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#272] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#60] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#83] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#257] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#68] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#153] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#199] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#211] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#176] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#234] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#130] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#191] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#219] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#8] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#127] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#283] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#104] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#13] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#36] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#71] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#94] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#260] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#207] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#56] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#142] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#188] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#222] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#268] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#79] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#165] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#245] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#180] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#139] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#116] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#294] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#305] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#48] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#210] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#25] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#271] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#82] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#86] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#192] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#218] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#233] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#279] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#154] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#177] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#256] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#131] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#9] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#105] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#128] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#282] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#18] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#189] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#221] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#33] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#51] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#10] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#74] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#97] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#181] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#206] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#229] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#143] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#166] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#244] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#267] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#59] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#120] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#117] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#293] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#304] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#178] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#232] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#22] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#45] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#270] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#62] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#85] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#170] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#193] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#217] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#255] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#278] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#155] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#132] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#129] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#281] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#106] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#19] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#167] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#243] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#220] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#11] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#34] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#50] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#73] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#96] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#205] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#182] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#228] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#58] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#144] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#266] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#121] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#289] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#118] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#292] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#303] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#156] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#179] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#254] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#231] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#46] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#23] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#61] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#84] (0 ms)</li><li>shop.BehaviorEquivalenceTest.[engine:junit-jupiter]/[class:shop.BehaviorEquivalenceTest]/[test-template:legacyAndRefactored_produceIdenticalRows(java.lang.String)]/[test-template-invocation:#1] (16 ms)</li>
+</ul>
+
+<br/>
+
+Report generated by <a href='https://pitest.org'>PIT</a> 1.16.1
+
+</body>
+</html>
